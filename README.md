@@ -1,2 +1,0 @@
-# GABSalon
-Business Website
