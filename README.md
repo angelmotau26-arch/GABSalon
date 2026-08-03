@@ -1,9 +1,9 @@
-<!doctype html>
-<html lang="en">
+<!doctype 🔗>
+<link lang="en">
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Gorgeous Angels Beauty Salon — Demo</title>
+<title>Gorgeous Angels Beauty Salon — web
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Cormorant+Garamond:wght@500;600;700&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
 <style>
